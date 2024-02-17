@@ -21,9 +21,11 @@ También tendrá la opción de registrar un animal si ha sido encontrado pudiend
 Wallapet está diseñado para dispositivos Android con la versión 7.0 o superior
 
 ## Cómo usar Wallapet
-Wallapet tiene una interfaz sencilla e intuitiva. Al abrir la aplicación nos dará la bienvenida y mostrará dos opciones (más adelante las explicaremos con más detalle):
+Wallapet tiene una interfaz sencilla e intuitiva. Al abrir la aplicación nos dará la bienvenida y mostrará cuatro opciones (más adelante las explicaremos con más detalle):
 - Quiero ver mascotas perdidas
 - Quiero entrar una nueva mascota
+- Quiero ver consejos
+- Contactos de interés
   
 En todo momento de la aplicación, tendremos presente una barra inferior donde podremos ir directamente a la pantalla principal o a la pantalla 'Acerca De' a través de los iconos de la barra inferior.
 
