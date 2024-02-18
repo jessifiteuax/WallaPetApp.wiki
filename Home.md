@@ -29,6 +29,8 @@ Wallapet tiene una interfaz sencilla e intuitiva. Al abrir la aplicación nos da
   
 En todo momento de la aplicación, tendremos presente una barra inferior donde podremos ir directamente a la pantalla principal o a la pantalla 'Acerca De' a través de los iconos de la barra inferior.
 
+![Screenshot_20240218_111915](https://github.com/jessifiteuax/WallaPetApp/assets/156848338/5813812f-73ed-4cf2-bc02-af210a54df8f)
+
 
 ### Quiero ver mascotas perdidas
 
