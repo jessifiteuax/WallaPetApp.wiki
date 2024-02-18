@@ -28,8 +28,7 @@ Wallapet tiene una interfaz sencilla e intuitiva. Al abrir la aplicación nos da
 - Quiero ver consejos
 - Contactos de interés
   
-En todo momento de la aplicación, tendremos presente una barra inferior donde podremos ir directamente a la pantalla principal o a la pantalla 'Acerca De' a través de los iconos de la barra inferior.
-
+En todo momento de la aplicación, tendremos presente una barra inferior donde podremos ir directamente a la pantalla principal o a la pantalla 'Acerca De' a través de los iconos de la barra inferior, así como un botón en la parte superior para poner la aplicación en modo oscuro
 
 ![HomeR](https://github.com/jessifiteuax/WallaPetApp/assets/156848338/3be3c55e-f7ec-4a17-8e13-f328e38f272b)
 
